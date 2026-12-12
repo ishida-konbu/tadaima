@@ -1,0 +1,53 @@
+『ただいま』制作ノート　｜　結末に触れています
+
+映像ファイル　Tadaima.mp4
+15秒　1920 × 1080　毎秒30フレーム　ステレオ
+
+日が差す食卓に向かって七歩。足が止まっても、家の奥行きだけが伸び続ける。ようやく目の前に戻ってきた椅子は、さっきと向きが違う。
+
+映像には内蔵の画像生成ツール（ImageGen）で作成した静止画素材を使いました。廊下と居間の立体空間に素材を投影し、カメラの動き、床の映り込み、被写界深度を計算して映像化しています。足音や外のざわめき、グラスの音はこの映像に合わせて合成しました。
+
+画像素材と生成時のプロンプト原文
+作業用の素材の位置はこのノートからの相対パスです。動画は単体で再生できます。
+
+1　廊下と食卓
+保存先　../src/home.png
+
+Use case: photorealistic-natural. Asset type: full bleed 16:9 widescreen cinematic live-action still, high resolution 2560x1440. Primary request: A beautifully real unretouched handheld movie frame of the ordinary interior of a small lived-in Tokyo apartment on a still, warm late summer afternoon. We are looking straight down a SHORT residential hallway into a cheerful sun-flooded dining room. The dining room is the hero. A single vivid vermilion orange-red kitchen chair seen from the back is dead center, facing away from us at a small light wooden dining table, a half-full drinking glass on that table, a little house plant at one side, and a glowing large window covered with thin translucent white curtains behind them. Strong late afternoon light passes across the room and pools and reflects on the glossy amber wooden floor all the way towards the camera. The entrance to this dining room is a simple wide rectangular OPEN wood-trimmed doorway at the exact center of the picture, both top and bottom of doorway visible, occupies approx 34 percent of the image WIDTH and 77 percent of image HEIGHT. We are a few paces away. 
+Surroundings: hallway with close subtly textured warm off-white wallpaper walls on both sides, dark honey wood skirting boards, glossy strip oak floorboards running lengthwise and a little bit of pale flat ceiling. Flush closed simple wooden interior doors on the side walls, plain vertical dark honey wood door casings. One small ordinary cream wall switch. Keep hallway totally clear, floor empty, no objects jutting out. Hall is in deep soft cool shadow, clear natural reflected highlights on varnish. Ordinary, quiet, clean but used 1990s Japanese home, no luxury. Tiny real signs of wear and patina. 
+Composition: perfect one point perspective, straight-on level rectilinear wide angle 19mm lens at 1.18 meters height, vanishing point is dead center. No tilt. Parallel vertical lines. We need a clear large unobstructed view into the dining room. Premium Japanese live action drama 35mm cinema still. Highly realistic, tactile photographic details and naturally uneven illumination, soft film grain, good dynamic range, warm highlights and dark cool shadows. Natural, candid realism. Absolutely no people or animals, no signage or typography, no graphics, no borders, no watermark, no captions. Avoid CGI, illustration, symmetry of furnishings, horror tropes, dark spooky lighting.
+
+
+2　こちらを向いた椅子の接写
+保存先　../src/chair.png
+参照素材　home.png
+
+Use case: precise-object-edit. Make the FINAL shot in this live action film. Same dining room in image 1, identical decor, light and time of day. The camera has now moved straight forward completely THROUGH the doorway, into the sunlit dining area. There is NO hallway, doorway or wall in view. We are now WITHIN ARM'S REACH of the central red wooden chair. One change: this same red chair has been TURNED AROUND exactly 180 degrees to face directly TOWARDS THE VIEWER, the backrest now against the table, red wooden seat visible, like an invitation to sit. Center the chair exactly. Low eye level, chest height to someone sitting, still head-on, looking SLIGHTLY down. The beautiful well worn vermilion wooden chair looms VERY LARGE and close, FILLING the frame from a little below the top edge to cropped off at the bottom. Chair spans 50 percent of picture width. Visible fine detail of scratches, rubbed shiny wood grain. Through the red ladder of vertical wooden slats, see the same tabletop BEHIND it, half filled glass of water to the left, potted plant to right, same two pale honey wooden chairs at edges, soft sun-filled translucent curtains and backlit green leaves outside. The chair in front distinctly darker against this lovely light, dappled flecks of sunlight grazing one side. Sharp focus on the chair, slightly soft background. Maintain same beautiful cinematography, tactile detailed wood, subtle grain, ordinary realism, occlusion. Absolutely no people, no text. 16:9 widescreen movie frame, photorealistic.
+
+
+3　椅子の背後に見える食卓
+保存先　../src/clean.png
+参照素材　chair.png
+
+Use case: precise-object-edit. VFX clean background plate. Remove ONLY the red chair in the foreground completely; reveal the rest of the wooden table, white curtain and the wooden floor behind it. Keep all other items in the scene absolutely fixed and identical right down to pixel, match the wooden table and every detail of lighting, floor, glass, curtain, side chairs and plant exactly. No new additions, absolutely no other changes. Same camera, same framing, focal length and crop, same color, 16:9. Maintain photorealism.
+
+
+4　廊下の床板
+保存先　../src/wood.png
+
+Use case: photorealistic-natural. Create a high resolution photographic texture map for 3D material, entire image filled edge to edge with a top-down orthographic straight-on view of narrow Japanese honey brown oak wood strip parquet floor boards. 14 narrow planks across width, running perfectly VERTICALLY from top to bottom. Each plank continuous through frame. Closely fitted thin darker hairline seams. Warm medium amber brown, old Japanese home, realistic quiet close wood grain, naturally varied subtle patina, very few knots, some delicate micro scratches in finish. Plane wholly uniformly diffusely illuminated, no hot spots or shadows, no specular, no gradient, no borders, no text. Square format 1536x1536. Photographic material scan albedo.
+
+
+5　食卓のある部屋の全景
+保存先　../src/dining.png
+参照素材　home.png
+
+Use case: precise-object-edit. This is a visual effects background projection plate. Remove the entire hallway, front walls and door frame, revealing the rest of the dining room that lies behind them. KEEP THE EXACT CURRENT DISTANCE AND CAMERA AND VIEWPOINT. Keep the existing center of the image PIXEL FOR PIXEL, including the red chair and table and curtains and potted plant and floor. Do NOT crop in. Fill out the entire image with a wider view of the room by expanding outwards to the left and right, upwards to the ceiling and down to the floor. Table remains at center spanning just 20% of image width, central vermilion chair only 7% of image width. Reveal the hidden rest of the room all around. Translucent white curtained window directly behind the dining table with beige drapes, two simple light wood chairs on sides, warm white plaster walls, ordinary Japanese lived-in dining room with 1990s furnishings, a low sideboard off to one side, potted plants, same sunlit honey wood strip flooring. Perfectly photographic still 16:9, no humans or animals, no text whatsoever.
+
+
+6　窓と床の背景
+保存先　../src/empty.png
+参照素材　dining.png
+
+Use case: precise-object-edit. Visual effects clean plate from a locked-off camera. Remove the entire central group of furniture: the three chairs (including the red chair), the dining table along with the glass and little potted plant on top of that table, and all their shadows and reflections. The center of the room is now empty. Sun-dappled wooden floor and sheer curtains continue behind the removed furniture. All else in this sunlit room stays identical, pixel-for-pixel including floor, curtains over window, all other furniture on the sides. Do not crop, shift or alter lighting or focus. Photographic 16:9.
+

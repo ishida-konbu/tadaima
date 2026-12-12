@@ -1,0 +1,3 @@
+#!/bin/bash
+set -e
+clang++ -fblocks -std=c++17 -O3 -mcpu=native -ffast-math film.cpp $(pkg-config --cflags --libs libpng) -o film
